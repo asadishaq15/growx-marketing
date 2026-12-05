@@ -33,8 +33,49 @@ export default function ServicesPage() {
 
 
 
+            {/* Quick Vertical Selector Bar */}
+            <div className="sticky top-[72px] z-30 bg-white/95 backdrop-blur-md border-b border-gray-200">
+                <div className="container mx-auto px-6 py-3 flex flex-wrap items-center justify-between gap-3 max-w-6xl">
+                    <div className="flex items-center gap-3 flex-1 min-w-[220px]">
+                        <label htmlFor="quick-vertical-jump" className="text-xs font-semibold uppercase tracking-wider text-gray-500 whitespace-nowrap">
+                            Jump to Vertical:
+                        </label>
+                        <select
+                            id="quick-vertical-jump"
+                            defaultValue=""
+                            onChange={(e) => {
+                                if (e.target.value) {
+                                    router.push(`/services/${e.target.value}`);
+                                }
+                            }}
+                            className="flex-1 max-w-xs px-3 py-1.5 text-sm rounded-lg border border-gray-300 bg-white text-gray-800 font-medium focus:outline-none focus:ring-2 focus:ring-green-600"
+                        >
+                            <option value="" disabled>Select a service...</option>
+                            {services.map((s) => (
+                                <option key={s.slug} value={s.slug}>
+                                    {s.title}
+                                </option>
+                            ))}
+                        </select>
+                    </div>
+                    <button
+                        onClick={() => {
+                            const formEl = document.getElementById('service-query-form');
+                            if (formEl) {
+                                const y = formEl.getBoundingClientRect().top + window.scrollY - 100;
+                                window.scrollTo({ top: y, behavior: 'smooth' });
+                            }
+                        }}
+                        className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors inline-flex items-center gap-1.5"
+                    >
+                        Get Leads
+                        <ArrowRight className="w-4 h-4" />
+                    </button>
+                </div>
+            </div>
+
             {/* Services Overview */}
-            <section className="py-32 bg-white">
+            <section className="py-16 sm:py-20 bg-white">
                 <div className="container mx-auto px-6">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-6">
@@ -55,7 +96,7 @@ export default function ServicesPage() {
                             <Link
                                 key={service.id}
                                 href={`/services/${service.slug}`}
-                                className="group bg-green-50 rounded-xl shadow-lg border-2 border-green-200 hover:border-green-500 hover:shadow-xl transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 cursor-pointer overflow-hidden flex flex-col"
+                                className="group bg-white rounded-xl shadow-sm border border-gray-200 hover:border-green-300 hover:shadow-md transition-[box-shadow,border-color] duration-200 cursor-pointer overflow-hidden flex flex-col"
                             >
                                 {/* Service Image */}
                                 <div className="relative h-48 bg-green-50 overflow-hidden">

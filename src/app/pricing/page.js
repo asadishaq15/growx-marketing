@@ -27,11 +27,11 @@ export default function PricingPage() {
             </section>
 
             {/* Pricing Cards */}
-            <section className="py-32">
+            <section className="py-16 sm:py-20">
                 <div className="container mx-auto px-6">
                     <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
                         {/* Design Only Plan */}
-                        <div className="bg-white p-8 rounded-3xl shadow-lg border border-gray-200 hover:shadow-xl transition-all duration-500 hover:scale-105">
+                        <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-200 hover:shadow-md hover:border-green-300 transition-[box-shadow,border-color] duration-200">
                             <div className="mb-8">
                                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Design only</h3>
                                 <p className="text-gray-600 mb-8">Works for companies who want beautiful designs with quick turn around time.</p>
@@ -78,7 +78,7 @@ export default function PricingPage() {
                         </div>
 
                         {/* Full-stack Team Plan - Featured */}
-                        <div className="bg-gray-900 p-8 rounded-3xl shadow-xl relative hover:shadow-2xl transition-all duration-500 hover:scale-105">
+                        <div className="bg-gray-900 p-8 rounded-2xl shadow-lg relative hover:shadow-xl transition-shadow duration-200">
                             <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
                                 <div className="bg-green-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold">
                                     Most popular
@@ -212,7 +212,7 @@ export default function PricingPage() {
             <ROICalculator />
 
             {/* CTA Section */}
-            <section className="py-32 bg-green-500">
+            <section className="py-16 sm:py-20 bg-green-600">
                 <div className="container mx-auto px-6 text-center">
                     <h2 className="text-4xl font-bold text-white mb-8">
                         Ready to Get Expert Insurance Guidance?
