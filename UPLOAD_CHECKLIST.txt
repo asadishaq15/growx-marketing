@@ -1,0 +1,113 @@
+═══════════════════════════════════════════════════════════════
+    HOSTINGER UPLOAD CHECKLIST FOR GROWX WEBSITE
+═══════════════════════════════════════════════════════════════
+
+📁 FILES LOCATION: C:\Users\HP\Desktop\all data\Growx\growx\out\
+
+═══════════════════════════════════════════════════════════════
+
+STEP 1: LOGIN TO HOSTINGER
+═══════════════════════════════════════════════════════════════
+□ Go to: https://hpanel.hostinger.com
+□ Login with your credentials
+□ Click "File Manager" in sidebar
+□ Open "public_html" folder
+
+═══════════════════════════════════════════════════════════════
+
+STEP 2: PREPARE FILES TO UPLOAD
+═══════════════════════════════════════════════════════════════
+□ Go to: C:\Users\HP\Desktop\all data\Growx\growx\out\
+□ Select ALL files and folders INSIDE "out" folder
+□ DO NOT select the "out" folder itself!
+
+WHAT TO SELECT (inside out folder):
+□ index.html
+□ 404.html
+□ _next folder
+□ aboutus folder
+□ services folder
+□ products folder
+□ contact folder
+□ blog folder
+□ pricing folder
+□ faq folder
+□ get-started folder
+□ images folder
+□ All image files (*.jpg, *.png, *.svg, etc.)
+□ favicon.ico
+
+═══════════════════════════════════════════════════════════════
+
+STEP 3: UPLOAD TO HOSTINGER
+═══════════════════════════════════════════════════════════════
+□ In File Manager, make sure you're in "public_html"
+□ Click "Upload" button
+□ Select all files from Step 2
+□ Wait for upload to complete (may take 5-10 minutes)
+□ Check upload progress bar reaches 100%
+
+═══════════════════════════════════════════════════════════════
+
+STEP 4: VERIFY FILES ARE IN CORRECT LOCATION
+═══════════════════════════════════════════════════════════════
+After upload, check that public_html contains:
+
+□ index.html (directly in public_html)
+□ _next folder (directly in public_html)
+□ images folder (directly in public_html)
+□ All page folders (aboutus, services, etc.)
+
+WRONG LOCATION: public_html/out/index.html ✗
+RIGHT LOCATION: public_html/index.html ✓
+
+═══════════════════════════════════════════════════════════════
+
+STEP 5: TEST YOUR WEBSITE
+═══════════════════════════════════════════════════════════════
+□ Open your domain in browser
+□ Check homepage loads
+□ Click on "Services" - should load correctly
+□ Click on "Products" - should load correctly
+□ Click on "About Us" - should load correctly
+□ Click on "Contact" - should load correctly
+□ Check images are displaying
+□ Test contact form submission
+□ Check mobile view (resize browser)
+
+═══════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ PROBLEM: Pages show 404 error
+✅ SOLUTION: Files are in wrong location. Delete everything 
+   and re-upload CONTENTS of out folder (not out folder itself)
+
+❌ PROBLEM: No styling/CSS missing
+✅ SOLUTION: _next folder missing or incomplete. Re-upload 
+   the _next folder completely
+
+❌ PROBLEM: Images not showing
+✅ SOLUTION: Upload images folder and all image files to root 
+   of public_html
+
+❌ PROBLEM: Contact form not working
+✅ SOLUTION: Check browser console (F12) for errors. Verify 
+   Google Apps Script URL is correct
+
+═══════════════════════════════════════════════════════════════
+
+QUICK REFERENCE
+═══════════════════════════════════════════════════════════════
+Files Location: C:\Users\HP\Desktop\all data\Growx\growx\out\
+Upload To: public_html (in Hostinger File Manager)
+Hostinger Panel: https://hpanel.hostinger.com
+Support: 24/7 Chat in Hostinger Panel
+
+═══════════════════════════════════════════════════════════════
+
+✅ UPLOAD COMPLETE! Your website should now be live!
+
+═══════════════════════════════════════════════════════════════
+
